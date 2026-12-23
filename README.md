@@ -1,16 +1,52 @@
-## Hi there 👋
+# 付泽瑀 · Zeyu Fu
 
-<!--
-**NoOt922/NoOt922** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI 应用 / FDE 前线部署工程师 & 解决方案实习求职者**  
+北京科技大学（211）自动化本科 2028 届（前 5%，Python 95 / 工科数学分析 96） · 帝国理工学院 Computing (Visual Computing & Robotics) 国家公派交换 · 雅思 7.5（单项最低 7.0） · 中信证券硬科技投资实习
 
-Here are some ideas to get you started:
+> **可实习时间**：`2027.01.08` 起可入职｜寒假全勤（5 天/周）｜3 月开学后保底 **3 天现场 + 1 天远程**，稳定实习至 `2027.05` 底（4.5 个月）  
+> **联系方式**：15633977222 ｜ guzeyi09@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 核心项目展示
+
+### 1. 家教题库与错题回访平台（独立 0→1 交付 · 累计售出 10+ 份订阅）
+- **定位与闭环**：面向家教师生痛点独立交付全栈应用（`Flask + SQLite`），跑通**题库标签化筛选 → 整卷/单题派发 → 图片交卷 → 教师批阅 → 错题归档 → 原题订正复核 → 学情报告**完整闭环。
+- **AI 工作流**：基于 `Coze` 搭建多节点 Workflow（意图路由、条件分支、结构化 JSON 输出校验）并接入题库/错题知识库 RAG，通过自定义 API 插件对接后端数据读写；设计周练生成 Skill 自动产出专项练习。
+- **下方为 86 秒真实系统全流程演示（隔离演示库 · 无配音 · 1080p）**：
+
+https://github.com/user-attachments/assets/83e5d8e6-4a96-483f-a017-2e2eda7a8910
+
+<table>
+  <tr>
+    <td width="50%"><img src="https://github.com/user-attachments/assets/8bb7f6c8-906b-429b-9232-028494ff77ce" alt="教师端核对学生卷" /><br /><sub>教师端：核对题目与解析，确认派发专项练习</sub></td>
+    <td width="50%"><img src="https://github.com/user-attachments/assets/fe83cfb9-931d-4234-80a4-90a3f2986ccd" alt="学生端错题回顾" /><br /><sub>学生端：错题自动归档、回顾原题解析与同类练习</sub></td>
+  </tr>
+</table>
+
+*注：因含商业题库运营逻辑，源码仓库保持 Private；面试时可现场演示与逐模块讲解代码。*
+
+---
+
+### 2. 海胆视觉识别与模型训练平台（SRTP 项目负责人 / 队长）
+- **场景与部署**：面向海产品捕捞一线商家与非编程成员，基于 `Streamlit + YOLOv8/YOLOv11 + ByteTrack` 实现图片/视频/摄像头实时识别，独立进程管理训练任务与 PT/ONNX 导出，提供 **Windows CPU 便携零配置部署脚本**。
+- **工作流封装**：将批量自动标注与多 Batch Size 训练流程封装为可复用 Skill，降低手工标注与调参门槛。
+- **量化结果与成果**：
+  - 623 张标注图像训练评估，YOLOv8 + CBAM 验证集 **`mAP@0.50` 达 `94.40%`**、**`mAP@0.50:0.95` 达 `73.26%`**
+  - **“挑战杯”专项赛国家二等奖**（队长）、中国国际大学生创新大赛（2026）北京赛区铜奖、校“摇篮杯”一等奖
+  - **国家软件著作权 1 项**（学生第一完成人，《海胆目标检测与AUV抓取辅助系统 V1.0》，登记号 `2026SR1267390`）
+
+*注：因涉及软件著作权与科研知识产权保护，源码仓库 `sea-urchin-auv-system` 保持 Private；面试时可展示实机运行视频、指标报告与代码架构。*
+
+---
+
+### 3. 肩关节活动范围评估测试系统（帝国理工学院交换项目）
+- 交付 RGB 网页端（`React + TensorFlow.js + BlazePose`）与 `ZED 2i` 本地采集工具（`OpenCV`），实现实时关键点/双肩角度可视化及带时间戳的 CSV/视频同步导出。
+- 支撑约 12 名受试者对照采集，完成 **Bland–Altman 一致性分析**，排查角度定义、时间对齐与遮挡误差。
+
+---
+
+## 技术栈与综合能力
+- **工程与交付**：`Python` · `C++` · `SQL (SQLite)` · `React` · `Flask` · `Streamlit` · `Linux` · `Git` · `Docker` · `REST API` · `ONNX`
+- **AI 与工作流**：`Coze (Workflow / 自定义插件 / 知识库 RAG)` · `Agent Skill 封装` · `PyTorch` · `OpenCV` · `YOLOv8/YOLOv11` · `ByteTrack`
+- **行业与沟通**：中信证券硬科技投资实习（研读 AMD / Intel / Oracle 英文财报） · 雅思 `7.5` · 极善于与人打交道，强客户沟通与跨团队推进能力
